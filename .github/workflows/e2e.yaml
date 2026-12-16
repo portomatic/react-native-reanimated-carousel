@@ -80,7 +80,7 @@ jobs:
   e2e-ios:
     needs: changes
     if: needs.changes.outputs.run_e2e == 'true'
-    runs-on: macos-15
+    runs-on: macarm-macos-15
     timeout-minutes: 90
     env:
       E2E_APP_ID: com.react-native-reanimated-carousel.example
